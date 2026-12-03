@@ -1,0 +1,2599 @@
+{
+  "spec": "agent-skills",
+  "generator": "skills_export.py",
+  "count": 150,
+  "skills": [
+    {
+      "name": "support-ticket-resolver",
+      "description": "Turns an inbound support ticket into a triaged, categorized, ready-to-send resolution: it reads the customer's real",
+      "tags": [
+        "customer-support",
+        "helpdesk",
+        "ticket",
+        "triage",
+        "escalation",
+        "macro",
+        "knowledge-base",
+        "CX"
+      ],
+      "bundle": "Customer-Support",
+      "standalone": true
+    },
+    {
+      "name": "data-quality-gate",
+      "description": "Declares runnable expectations (schema + value + statistical) over a dataset and validates a dataframe at the",
+      "tags": [
+        "data-science",
+        "data-quality",
+        "validation",
+        "pandera",
+        "great-expectations",
+        "schema",
+        "expectations",
+        "fail-closed"
+      ],
+      "bundle": "DataScience",
+      "standalone": true
+    },
+    {
+      "name": "feature-engineer",
+      "description": "Routes by data type to produce a logged feature matrix and sklearn Pipeline artifact.",
+      "tags": [
+        "data-science",
+        "feature-engineering",
+        "feature-store",
+        "pca",
+        "dimensionality",
+        "encoding",
+        "scaling",
+        "cross-features"
+      ],
+      "bundle": "DataScience",
+      "standalone": true
+    },
+    {
+      "name": "feature-engineering-subskills",
+      "description": "Reference library of tabular, time-series, and NLP feature engineering sub-procedures.",
+      "tags": [
+        "tabular-features",
+        "time-series-features",
+        "nlp-features",
+        "feature-subskills",
+        "encoding",
+        "lag-features",
+        "embeddings"
+      ],
+      "bundle": "DataScience",
+      "standalone": true
+    },
+    {
+      "name": "ml-pipeline-builder",
+      "description": "Orchestrates full ML lifecycle from ingest to serve, producing stage-status table and MLflow run ID.",
+      "tags": [
+        "data-science",
+        "ml-pipeline",
+        "mlops",
+        "end-to-end",
+        "pipeline-builder",
+        "training",
+        "serving"
+      ],
+      "bundle": "DataScience",
+      "standalone": true
+    },
+    {
+      "name": "mlops-deployer",
+      "description": "Covers model registry, rolling/canary/blue-green/shadow deployment strategy, and automated rollback.",
+      "tags": [
+        "data-science",
+        "mlops",
+        "deployment",
+        "canary",
+        "blue-green",
+        "model-registry",
+        "drift-monitoring",
+        "retraining",
+        "ci-cd",
+        "airflow",
+        "mlflow"
+      ],
+      "bundle": "DataScience",
+      "standalone": true
+    },
+    {
+      "name": "mlops-monitoring",
+      "description": "Configures two-layer drift monitoring, retraining strategy, and LLM inference optimization.",
+      "tags": [
+        "mlops-monitoring",
+        "drift-detection",
+        "retraining",
+        "inference-optimization",
+        "quantization",
+        "prompt-caching",
+        "model-promotion"
+      ],
+      "bundle": "DataScience",
+      "standalone": true
+    },
+    {
+      "name": "model-evaluator",
+      "description": "Produces PASS/FAIL verdict with metrics, fairness audit, SHAP explainability, and baseline delta.",
+      "tags": [
+        "data-science",
+        "model-evaluation",
+        "overfitting",
+        "cross-validation",
+        "metrics",
+        "bias-audit",
+        "explainability"
+      ],
+      "bundle": "DataScience",
+      "standalone": true
+    },
+    {
+      "name": "notebook-debugger",
+      "description": "Classifies ML failures into five types using 5-Whys trace and root-cause diagnosis.",
+      "tags": [
+        "data-science",
+        "debugging",
+        "overfitting",
+        "underfitting",
+        "data-drift",
+        "concept-drift",
+        "silent-failure",
+        "ml-debug"
+      ],
+      "bundle": "DataScience",
+      "standalone": true
+    },
+    {
+      "name": "ai-agent-node",
+      "description": "Produces a complete importable AI-agent node with system prompt, tool schemas, and cost guards.",
+      "tags": [
+        "ai-node",
+        "claude-node",
+        "llm-node",
+        "agent-node",
+        "n8n-ai",
+        "make-ai",
+        "prompt-node",
+        "tool-call-node",
+        "importable-json",
+        "system-prompt",
+        "tool-schema",
+        "memory"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "automation",
+      "description": "Picks n8n/Make/Zapier across four axes and produces a node-by-node workflow spec.",
+      "tags": [
+        "automation",
+        "n8n",
+        "make-com",
+        "zapier",
+        "workflow-router",
+        "platform-choice",
+        "integration-design"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "browser-automation-cloud",
+      "description": "Picks cloud browser provider with cost math and produces a runnable agent with budget kill-switch.",
+      "tags": [
+        "browser-cloud",
+        "scraping-cloud",
+        "captcha",
+        "proxy",
+        "sandbox-browser",
+        "parallel-browsers",
+        "remote-browser",
+        "stealth",
+        "browserless",
+        "scrapingbee",
+        "apify",
+        "browserbase"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "browser-automation",
+      "description": "Picks Playwright/Puppeteer/Selenium and produces a complete runnable local script with rate-limit.",
+      "tags": [
+        "browser",
+        "scraping",
+        "web-automation",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "browser-use",
+        "form-fill",
+        "e2e",
+        "headless"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "documents",
+      "description": "Produces .docx and/or .pdf files covering the full document lifecycle with PDF/A export.",
+      "tags": [
+        "docx",
+        "pdf",
+        "word-doc",
+        "form-fill",
+        "ocr",
+        "merge-pdf",
+        "read-file",
+        "office-document",
+        "toc",
+        "headings",
+        "letterhead",
+        "page-numbers"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "file-reading-router",
+      "description": "per_file_size_cap_bytes: <int> # default 524288000 (500MB); files exceeding this → REFUSED",
+      "tags": [
+        "file-reading",
+        "upload",
+        "routing",
+        "ingestion",
+        "file-type",
+        "triage",
+        "system-skill"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": false
+    },
+    {
+      "name": "ldr-research-engine",
+      "description": "Produces a markdown synthesis with inline citations across four depth modes and source weighting.",
+      "tags": [
+        "ldr",
+        "deep-research",
+        "research",
+        "arxiv",
+        "pubmed",
+        "local-llm",
+        "rag",
+        "report",
+        "citation",
+        "academic",
+        "competitive-intelligence",
+        "private-docs"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "make-builder",
+      "description": "Designs a complete Make.com scenario blueprint with error routes on every external-app module.",
+      "tags": [
+        "make",
+        "make-com",
+        "integromat",
+        "scenario",
+        "blueprint",
+        "module",
+        "webhook-make",
+        "schedule-make",
+        "automation"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "mcp-builder",
+      "description": "Produces a deployable MCP server in TypeScript or Python with typed schemas and auth injection.",
+      "tags": [
+        "mcp-builder",
+        "mcp",
+        "mcp-server",
+        "build-mcp",
+        "claude-tools",
+        "function-call",
+        "typescript-mcp",
+        "python-mcp",
+        "fastmcp",
+        "connect-claude-to"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "n8n-builder",
+      "description": "Produces importable n8n workflow JSON with node walkthrough, credentials, and error branches.",
+      "tags": [
+        "n8n",
+        "workflow",
+        "webhook",
+        "trigger",
+        "node",
+        "expression",
+        "json-workflow",
+        "import-export",
+        "automation"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "notebooklm",
+      "description": "Curates sources into NotebookLM and produces grounded notes plus matched artifact pack.",
+      "tags": [
+        "notebooklm",
+        "grounded-rag",
+        "research-notebook",
+        "source-curation",
+        "podcast",
+        "flashcards",
+        "quiz",
+        "mind-map",
+        "standalone"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "obsidian-vault",
+      "description": "Produces a vault-ready markdown note with wikilink map, index updates, and shell commands.",
+      "tags": [
+        "obsidian",
+        "vault",
+        "notes",
+        "wikilinks",
+        "index-notes",
+        "knowledge-management",
+        "pkm",
+        "zettelkasten",
+        "markdown",
+        "title-case"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "pptx-fidelity-audit",
+      "description": "Scores a .pptx across seven fidelity dimensions and issues a SHIP/NO-SHIP verdict.",
+      "tags": [
+        "pptx-fidelity",
+        "audit",
+        "pptx",
+        "html-to-pptx",
+        "design-fidelity",
+        "slide-audit",
+        "export-audit",
+        "brand-compliance",
+        "accessibility",
+        "ship-gate",
+        "standalone"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "presentations",
+      "description": "Produces a complete .pptx deck with narrative spine, design system, build script, and QA report.",
+      "tags": [
+        "pptx",
+        "slides",
+        "deck",
+        "pitch-deck",
+        "powerpoint",
+        "presentation",
+        "apply-theme",
+        "speaker-notes",
+        "narrative-craft"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "ragflow-document-pipeline",
+      "description": "ingest a set of documents into a RAGFlow knowledge base — chunk, OCR, embed, index — and emit a verifiable index_state envelope for downstream retrieval",
+      "tags": [
+        "ragflow",
+        "rag",
+        "document-pipeline",
+        "enterprise-rag",
+        "ocr",
+        "pdf-ingestion",
+        "citation-grounding",
+        "agentic-retrieval",
+        "knowledge-base",
+        "private-docs",
+        "document-search",
+        "vector-db"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": false
+    },
+    {
+      "name": "research-to-draft-pipeline",
+      "description": "Converts a research corpus into a publishable first draft with inline citations and voice preserved.",
+      "tags": [
+        "research-draft",
+        "citations",
+        "content-writing",
+        "cited-draft",
+        "research-writer",
+        "hooks",
+        "outline-to-draft",
+        "source-attribution",
+        "voice-preservation"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "teach-me-how",
+      "description": "Turns a learning request into a level-calibrated tutorial with exercises and answers.",
+      "tags": [
+        "teach",
+        "learn",
+        "explain",
+        "concept",
+        "tutorial",
+        "education",
+        "comprehension",
+        "pedagogy"
+      ],
+      "bundle": "Docs-and-Workflow",
+      "standalone": true
+    },
+    {
+      "name": "curriculum-builder",
+      "description": "Designs a course, learning path, or education-app structure from learning-science first principles: define mastery",
+      "tags": [
+        "education",
+        "curriculum",
+        "instructional-design",
+        "spaced-repetition",
+        "scaffolding",
+        "mastery",
+        "edtech",
+        "learning"
+      ],
+      "bundle": "Education",
+      "standalone": true
+    },
+    {
+      "name": "claude-sdk-agent-builder",
+      "description": "runnable Claude SDK agent: loop, typed tool handlers, requirements, .env, dry-run",
+      "tags": [
+        "claude-sdk",
+        "agent-builder",
+        "mcp-native",
+        "anthropic",
+        "tool-use",
+        "scaffolder",
+        "multi-step-agent",
+        "agent-loop",
+        "standalone",
+        "output-skill"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "crewai-definitions",
+      "description": "CrewAI agents.py+tasks.py with backstories + explicit context chaining",
+      "tags": [
+        "crewai-agents",
+        "crewai-tasks",
+        "agent-definitions",
+        "task-definitions",
+        "crewai-roles",
+        "crew-config",
+        "standalone"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "crewai-multi-agent",
+      "description": "complete runnable CrewAI project (agents+tasks+Crew assembly+requirements)",
+      "tags": [
+        "crewai",
+        "multi-agent",
+        "role-based",
+        "crew",
+        "collaboration",
+        "researcher",
+        "writer",
+        "agent-team",
+        "pipeline",
+        "hierarchical",
+        "standalone"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "eval-runner",
+      "description": "one phase of the eval lifecycle (audit/error-analysis/synthetic/property) → findings",
+      "tags": [
+        "eval",
+        "evaluation",
+        "eval-audit",
+        "error-analysis",
+        "synthetic-data",
+        "rag-eval",
+        "evaluation-pipeline"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "generative-ai-orchestrator",
+      "description": "picks LLM pattern+framework → full Python scaffold (model/memory/tools/cost)",
+      "tags": [
+        "genai",
+        "orchestrator",
+        "rag",
+        "agent-swarm",
+        "chain-of-thought",
+        "langchain",
+        "llamaindex",
+        "multi-agent",
+        "llm-scaffold",
+        "tool-calling",
+        "hybrid",
+        "standalone"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "judge-prompt-writer",
+      "description": "one-criterion judge prompt + failure taxonomy + 20-example calibration set",
+      "tags": [
+        "llm-judge",
+        "judge-prompt",
+        "rubric",
+        "evaluator",
+        "calibrate-judge",
+        "binary-judge",
+        "pass-fail",
+        "failure-taxonomy",
+        "ai-evaluation",
+        "standalone"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "judge-validator",
+      "description": "measure judge–human alignment on a calibration set and emit a structured PASS/FAIL verdict that downstream skills (prompt-writer, eval-pipeline, deployment gates)",
+      "tags": [
+        "judge-validator",
+        "llm-eval",
+        "qwk",
+        "calibration",
+        "bias-detection",
+        "evaluator-alignment",
+        "system-skill"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": false
+    },
+    {
+      "name": "langflow-visual-builder",
+      "description": "importable Langflow project: wired flow JSON + component config + API snippets",
+      "tags": [
+        "langflow",
+        "visual-builder",
+        "no-code",
+        "langchain",
+        "langgraph",
+        "agentflow",
+        "drag-drop",
+        "pipeline",
+        "self-hosted",
+        "flow-json",
+        "rag",
+        "multi-agent"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "langgraph-nodes",
+      "description": "runnable LangGraph node code: state schema, node fns, edge routers, assembly",
+      "tags": [
+        "langgraph-nodes",
+        "node-scaffold",
+        "graph-assembly",
+        "langgraph-run",
+        "checkpoint",
+        "retry-loop",
+        "langgraph-advanced",
+        "langgraph",
+        "stateful-agent",
+        "human-in-loop",
+        "output-skill"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "langgraph-workflow",
+      "description": "runnable LangGraph workflow: typed state, nodes, conditional edges, checkpoint",
+      "tags": [
+        "langgraph",
+        "stateful-agent",
+        "graph-workflow",
+        "human-in-loop",
+        "retry",
+        "branching",
+        "state-machine",
+        "checkpoint",
+        "conditional-edges",
+        "standalone"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "llm-eval-suite",
+      "description": "conductor routing an eval task to eval-runner/eval-scorer → structured findings",
+      "tags": [
+        "llm-eval",
+        "eval-audit",
+        "error-analysis",
+        "synthetic-data",
+        "llm-judge",
+        "judge-prompt",
+        "validate-evaluator",
+        "evaluate-rag",
+        "evals",
+        "evaluation-pipeline",
+        "ai-evaluation"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "mem0-agent-memory",
+      "description": "drop-in Mem0 package: agent loop (search+add), namespacing, retention, rollout",
+      "tags": [
+        "mem0",
+        "memory",
+        "persistent-memory",
+        "agent-memory",
+        "cross-session",
+        "personalization",
+        "context",
+        "user-memory",
+        "long-term-memory",
+        "stateless",
+        "session-memory",
+        "memory-layer"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "mem0-voice-lifecycle",
+      "description": "voice-agent memory: pipeline-boundary injector, capture path, TTL lifecycle",
+      "tags": [
+        "mem0-voice",
+        "pipecat",
+        "bolna",
+        "voice-agent-memory",
+        "memory-lifecycle",
+        "memory-management",
+        "mem0-advanced",
+        "output-skill"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "rag-evaluator",
+      "description": "separate retrieval+generation scores → which half is broken → SHIP/FIX verdict",
+      "tags": [
+        "rag-evaluation",
+        "retrieval-metrics",
+        "faithfulness",
+        "rag-quality",
+        "recall-k",
+        "mrr",
+        "hallucination-detection",
+        "standalone"
+      ],
+      "bundle": "Engineering-AI",
+      "standalone": true
+    },
+    {
+      "name": "cli-over-mcp-optimizer",
+      "description": "before any MCP tool call, return a structured decision picking native-CLI, MCP, or REST — and the exact piped command if CLI wins",
+      "tags": [
+        "cli",
+        "mcp",
+        "optimize",
+        "round-trip",
+        "local-tool",
+        "token-overhead",
+        "cli-vs-mcp",
+        "system-skill",
+        "gate"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": false
+    },
+    {
+      "name": "code-review-scorer",
+      "description": "score each candidate code-review issue on confidence × impact and apply the progressive filter, returning the issues that survive plus a binary quality gate",
+      "tags": [
+        "code-review",
+        "confidence-scoring",
+        "impact-scoring",
+        "false-positive-filter",
+        "review-gate",
+        "quality-gate",
+        "system-skill"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": false
+    },
+    {
+      "name": "code-review",
+      "description": "Runs six parallel specialist passes on a diff and emits scored, evidence-backed inline or terminal review findings.",
+      "tags": [
+        "code-review",
+        "pr-review",
+        "pull-request",
+        "local-review",
+        "pre-commit",
+        "uncommitted-changes",
+        "inline-comments",
+        "terminal-report",
+        "bug-hunter",
+        "security-audit",
+        "6-specialists"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "coding-behavior-guardrails",
+      "description": "convert an unscoped coding idea into a SCOPED_CODING_BRIEF by running four deterministic gates (THINK, SIMPLIFY, SURGICAL, VERIFY) before any code is written",
+      "tags": [
+        "coding-guardrails",
+        "karpathy",
+        "think-first",
+        "simplicity",
+        "surgical",
+        "verify-criteria",
+        "behavioral-layer",
+        "assumptions",
+        "scope-discipline",
+        "system-skill"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": false
+    },
+    {
+      "name": "critical-review",
+      "description": "Produces a quantified, strength-rated counter-argument with specific correction and meta-honesty for any proposal.",
+      "tags": [
+        "critical",
+        "advisor",
+        "steel-man",
+        "counter-argument",
+        "challenge",
+        "contrarian",
+        "devils-advocate",
+        "stop-ship",
+        "decision-gate"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "gstack",
+      "description": "Routes engineering tasks across seven modules and returns the selected module's deliverable.",
+      "tags": [
+        "gstack",
+        "engineering-workflow",
+        "office-hours",
+        "ship",
+        "code-review",
+        "investigate",
+        "qa",
+        "canary",
+        "guard",
+        "eng-review",
+        "idea-validation",
+        "iron-law"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "langfuse-agent-observability",
+      "description": "Turns a black-box LLM agent into a fully instrumented system with traces, cost dashboard, and eval harness.",
+      "tags": [
+        "langfuse",
+        "observability",
+        "tracing",
+        "llm-monitoring",
+        "cost-tracking",
+        "prompt-versioning",
+        "eval",
+        "agent-debugging",
+        "latency",
+        "token-cost",
+        "production-agents",
+        "langsmith-alternative"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "llm-judge-gate",
+      "description": "TESTED_CODE → [llm-judge-gate] → GATE_VERDICT → pre-commit-verify-chain → VERIFIED_COMMIT",
+      "tags": [
+        "llm-judge",
+        "gate",
+        "self-score",
+        "output-draft",
+        "gate-verdict",
+        "code-review",
+        "correctness",
+        "simplicity",
+        "pre-commit",
+        "pipeline-gate",
+        "system-skill"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": false
+    },
+    {
+      "name": "local-ai-docker-stack",
+      "description": "Produces a runnable Docker Compose stack wiring Ollama, Open WebUI, n8n, and Supabase for free local AI.",
+      "tags": [
+        "docker",
+        "local-ai",
+        "ollama",
+        "open-webui",
+        "n8n",
+        "supabase",
+        "self-hosted",
+        "free-tier",
+        "offline",
+        "docker-compose",
+        "zero-api-cost",
+        "rag"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "ml-ops-pipeline",
+      "description": "Turns a trained model into a production MLOps pipeline with Dockerfile, CI/CD, MLflow, and monitoring configs.",
+      "tags": [
+        "mlops",
+        "docker",
+        "kubernetes",
+        "github-actions",
+        "mlflow",
+        "model-deploy",
+        "ci-cd",
+        "model-registry",
+        "experiment-tracking",
+        "awesome-seml",
+        "standalone"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "performance-analyzer",
+      "description": "scan a PR_DIFF for performance regressions across three deterministic passes (code-level hot paths · architectural fan-out · runtime/infra pressure) and emit one",
+      "tags": [
+        "performance",
+        "lane-2",
+        "pr-review",
+        "hot-paths",
+        "architectural",
+        "runtime",
+        "n-plus-one",
+        "retry-storm",
+        "gc-pressure",
+        "connection-pool",
+        "specialist-analyzer"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "pre-commit-verify-chain",
+      "description": "verify TESTED_CODE through a deterministic 6-phase pipeline and emit either an APPROVED [verified] commit or a BLOCKED verdict — never apply a commit on ambiguity",
+      "tags": [
+        "pre-commit",
+        "verify",
+        "static-scan",
+        "baseline-delta",
+        "auto-fix",
+        "verified-commit",
+        "security-grep",
+        "code-review-gate",
+        "system-skill"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": false
+    },
+    {
+      "name": "pre-flight-env-calibrator",
+      "description": "Owns the probe → schedule → execute safety pattern (_lab/chains/probe_schedule_execute.py)",
+      "tags": [
+        "env",
+        "environment",
+        "preflight",
+        "validate",
+        "setup",
+        "config",
+        "system-skill"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": false
+    },
+    {
+      "name": "sadd-suite",
+      "description": "dispatch fresh subagents per task, gate each task on code review, and return verified per-task completion reports",
+      "tags": [
+        "sadd",
+        "subagent",
+        "parallel-agents",
+        "agent-dispatch",
+        "sequential-execution",
+        "parallel-execution",
+        "task-dispatch",
+        "parallel",
+        "concurrent",
+        "dispatch",
+        "speedup",
+        "fork-join"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": false
+    },
+    {
+      "name": "spec-driven-dev",
+      "description": "Turns a rough idea into a validated design spec, phased task plan, and TDD-enforced implementation protocol.",
+      "tags": [
+        "spec-driven",
+        "plan-task",
+        "implement-task",
+        "llm-judge",
+        "dev-quality-gate",
+        "brainstorm-design",
+        "multi-agent-dev",
+        "tdd",
+        "iron-law",
+        "verify-red",
+        "design-spec",
+        "task-plan"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "splice-surgeon",
+      "description": "The mandatory 5-step discipline for editing existing (esp. 100KB+ single-file) apps: unique anchor, derived scope, strict sim, cache bump, live probe — plus the dual-export real-browser-smoke law.",
+      "tags": [
+        "splice",
+        "edit-existing-app",
+        "single-file-app",
+        "surgical-edit",
+        "regression",
+        "sim",
+        "cache-bump",
+        "live-probe",
+        "dual-export",
+        "index-html"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "subagent-spec-compliance-chain",
+      "description": "execute an implementation plan by dispatching fresh subagents per task through a deterministic two-gate review (spec-compliance → code-quality) and emit a structu",
+      "tags": [
+        "subagent",
+        "spec-compliance",
+        "fresh-context",
+        "two-gate-review",
+        "sequential-review",
+        "spec-first",
+        "quality-second"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "tdd-protocol",
+      "description": "Produces a complete committable code-with-tests package walking every TDD cycle with real failing tests.",
+      "tags": [
+        "tdd",
+        "test-driven",
+        "red-green-refactor",
+        "acceptance-criteria",
+        "test-first",
+        "tdd-cycle",
+        "quality-gate",
+        "iron-law",
+        "output-skill"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "youtube-transcript-extractor",
+      "description": "Turns a YouTube URL into a cleaned transcript, metadata, 5-bullet summary, hook, and competitor analysis.",
+      "tags": [
+        "youtube-transcript",
+        "yt-dlp",
+        "transcript",
+        "subtitle",
+        "video-research",
+        "competitor-analysis",
+        "standalone"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": true
+    },
+    {
+      "name": "zero-downtime-migration-planner",
+      "description": "given a breaking change + its consumers, emit a migration_plan with EXPAND → MIGRATE → CONTRACT",
+      "tags": [
+        "migration",
+        "zero-downtime",
+        "expand-contract",
+        "parallel-change",
+        "schema-evolution",
+        "api-versioning",
+        "rollout",
+        "cutover",
+        "backfill",
+        "system-skill"
+      ],
+      "bundle": "Engineering-Core",
+      "standalone": false
+    },
+    {
+      "name": "browser-agent-modes",
+      "description": "Produces a cost-capped, audit-logged Python browser-automation script for extraction, monitoring, or form automation.",
+      "tags": [
+        "browser-agent-modes",
+        "scraping",
+        "competitor-research",
+        "price-monitor",
+        "form-automation",
+        "serp",
+        "browser-use",
+        "playwright",
+        "output-skill"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "browser-agent",
+      "description": "Turns a plain-English browser task into a cost-bounded, self-contained Python browser-agent script with safety controls.",
+      "tags": [
+        "browser-use",
+        "browser-agent",
+        "web-automation",
+        "vision-agent",
+        "playwright",
+        "web-scraping",
+        "autonomous-browser",
+        "competitor-research",
+        "price-monitoring",
+        "form-automation",
+        "headless-browser",
+        "web-agent"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "cli-tool-shipper",
+      "description": "package + distribute a CLI tool: runtime decision (static binary vs runtime-managed), channels with signed checksums, version/update honesty",
+      "tags": [
+        "cli",
+        "command-line",
+        "homebrew-formula",
+        "winget",
+        "cargo",
+        "npm",
+        "pipx",
+        "static-binary",
+        "github-releases",
+        "checksums",
+        "semver",
+        "distribution"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "design-an-interface",
+      "description": "Generates three candidate interface designs with contracts, comparison, recommendation, and a stress-test interview.",
+      "tags": [
+        "interface-design",
+        "design-it-twice",
+        "api-design",
+        "module-shape",
+        "parallel-agents",
+        "exploration",
+        "grill-me",
+        "stress-test",
+        "contracts",
+        "error-modes",
+        "naming",
+        "output-skill"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "desktop-app-shipper",
+      "description": "decide Tauri-vs-Electron by selector, then ship: sign → notarize → distribute (releases/brew/winget/direct) → auto-update",
+      "tags": [
+        "desktop",
+        "tauri",
+        "electron",
+        "code-signing",
+        "notarization",
+        "homebrew",
+        "winget",
+        "auto-update",
+        "distribution",
+        "github-releases"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "dify-advanced",
+      "description": "Produces a complete Dify production build: workflow JSON, RAG plan, Python API client, debugger checklist, deploy checklist.",
+      "tags": [
+        "dify-workflow",
+        "dify-rag",
+        "dify-api",
+        "dify-debugger",
+        "dify-prompts",
+        "knowledge-base",
+        "workflow-nodes",
+        "output-skill"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "dify-llm-platform",
+      "description": "Turns an LLM app idea into a deployable Dify package with Docker setup, model wiring, API contract, and hardening checklist.",
+      "tags": [
+        "dify",
+        "llm-platform",
+        "production",
+        "api-gateway",
+        "chatbot",
+        "workflow",
+        "self-hosted",
+        "prompt-management",
+        "rag",
+        "docker",
+        "anthropic",
+        "ollama"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "domain-model",
+      "description": "Turns a domain description into a full DDD package: ubiquitous language, bounded context, aggregates, invariants, and ADR candidates.",
+      "tags": [
+        "domain-model",
+        "ddd",
+        "ubiquitous-language",
+        "bounded-context",
+        "aggregate",
+        "entity",
+        "value-object",
+        "invariant",
+        "context-md",
+        "adr",
+        "terminology",
+        "standalone"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "git-guardrails-claude-code",
+      "description": "install a Claude Code PreToolUse Bash-matcher hook that blocks a fixed list of destructive git commands before they execute",
+      "tags": [
+        "git-guardrails",
+        "claude-code",
+        "pre-tool-use",
+        "hooks",
+        "git-safety",
+        "block-push",
+        "block-reset",
+        "system-skill",
+        "fail-closed"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": false
+    },
+    {
+      "name": "github-triage",
+      "description": "Turns a raw GitHub issue or queue into a recommended-state, reasoning, and ready-to-paste outcome payload for maintainers.",
+      "tags": [
+        "github-triage",
+        "issue-triage",
+        "labels",
+        "state-machine",
+        "gh",
+        "ready-for-agent",
+        "needs-triage",
+        "bugs",
+        "output-skill"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "headless-cms-integrator",
+      "description": "closes the CMS / content-platform gap",
+      "tags": [
+        "cms",
+        "headless-cms",
+        "sanity",
+        "wordpress",
+        "content-model",
+        "schema",
+        "publish-api",
+        "structured-content"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "description": "Produces a code-area map, friction survey, ranked deepening candidates, and anti-pattern audit for targeted refactoring.",
+      "tags": [
+        "architecture",
+        "refactor",
+        "deep-modules",
+        "seam",
+        "locality",
+        "leverage",
+        "codebase-improv",
+        "zoom-out",
+        "broader-context",
+        "code-map",
+        "abstraction-layerement",
+        "testability"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "kafka-streaming-log-platform",
+      "description": "9th end-to-end system-composer absorption (Apache Kafka + KRaft + Kafka Streams (and equivalents — Pulsar, Redpanda, NATS JetStream) → native skill, ZERO new internal entries",
+      "tags": [
+        "kafka",
+        "kraft",
+        "streaming",
+        "event-log",
+        "partitioning",
+        "consumer-groups",
+        "exactly-once",
+        "log-compaction",
+        "schema-registry",
+        "cdc",
+        "watermark",
+        "redpanda"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "karpathy-coding-discipline",
+      "description": "Surfaces hidden assumptions, forks interpretations, audits simplicity before any code is written.",
+      "tags": [
+        "karpathy",
+        "coding-discipline",
+        "pre-flight",
+        "assumption-surface",
+        "simplicity-audit",
+        "verifiable-success",
+        "code-review",
+        "anti-overengineering",
+        "llm-coding"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "karpathy-surgical",
+      "description": "Produces a minimal-diff plan, failing reproduction test, diff, and verification log for a targeted fix.",
+      "tags": [
+        "karpathy-surgical",
+        "surgical-changes",
+        "goal-driven",
+        "minimal-diff",
+        "scope-control",
+        "verification-loop",
+        "standalone"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "lsm-tree-storage-engine",
+      "description": "10th end-to-end system-composer absorption (LSM-tree (Log-Structured Merge-Tree) — RocksDB, LevelDB, Cassandra SSTables, HBase, ScyllaDB, BadgerDB, ClickHouse MergeTree → nati",
+      "tags": [
+        "lsm-tree",
+        "rocksdb",
+        "leveldb",
+        "cassandra",
+        "sstable",
+        "memtable",
+        "wal",
+        "compaction",
+        "bloom-filter",
+        "tombstone",
+        "leveled-compaction",
+        "tiered-compaction"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "micro-app-shipper",
+      "description": "The micro-app lane orchestrator — take a validated pain point to a shipped, hardened, spend-guarded, monetization-pre-registered micro-app (web app or extension), chaining the owned build/deploy/monetize skills with kill criteria armed from day one.",
+      "tags": [
+        "micro-app",
+        "micro-saas",
+        "ship-an-app",
+        "mvp",
+        "web-app",
+        "extension",
+        "utility-app",
+        "launch",
+        "apps-lane",
+        "indie",
+        "standalone"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "migrate-to-shoehorn",
+      "description": "Inventories and replaces TypeScript as casts in tests with type-safe shoehorn functions and diffs.",
+      "tags": [
+        "shoehorn",
+        "typescript",
+        "type-assertions",
+        "as",
+        "fromPartial",
+        "fromAny",
+        "test-types",
+        "design-md-contracts",
+        "token-types",
+        "design-system-types",
+        "type-safe-designtal-typescript",
+        "migration"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "mobile-app-builder",
+      "description": "closes the mobile-app-dev gap (zero mobile coverage before)",
+      "tags": [
+        "mobile",
+        "react-native",
+        "expo",
+        "native-app",
+        "eas",
+        "ota",
+        "app-store",
+        "cross-platform"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "qa",
+      "description": "Converts a conversational bug report into ready-to-file behavior-based GitHub issues with gh commands.",
+      "tags": [
+        "qa",
+        "bug-report",
+        "github-issue",
+        "qa-session",
+        "conversational-bugs",
+        "issue-breakdown",
+        "file-issue",
+        "output-skill"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "raft-consensus-implementer",
+      "description": "6th end-to-end system-composer absorption (Raft Consensus (Ongaro & Ousterhout 2014) / etcd / Consul / TiKV / CockroachDB → native skill, ZERO new internal entries needed)",
+      "tags": [
+        "raft",
+        "consensus",
+        "leader-election",
+        "log-replication",
+        "quorum",
+        "etcd",
+        "linearizable",
+        "split-brain-prevention",
+        "term-based"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "request-refactor-plan",
+      "description": "Produces a Fowler-discipline commit plan, decision document, and vertical-slice GitHub issue breakdown.",
+      "tags": [
+        "refactor-plan",
+        "refactoring-rfc",
+        "tiny-commits",
+        "martin-fowler",
+        "github-issue",
+        "incremental-refactor",
+        "vertical-slice",
+        "fowler",
+        "engineering-plan"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "scaffold-exercises",
+      "description": "Generates a lint-clean course section folder tree with filled stub files and shell creation commands.",
+      "tags": [
+        "scaffold-exercises",
+        "exercise-structure",
+        "course-section",
+        "problem",
+        "solution",
+        "explainer",
+        "lint",
+        "output-skill"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "setup-pre-commit",
+      "description": "Installs Husky + lint-staged + Prettier and writes full hook config files for a JS/TS repo.",
+      "tags": [
+        "pre-commit",
+        "husky",
+        "lint-staged",
+        "prettier",
+        "pre-commit-hooks",
+        "typecheck",
+        "commit-hooks",
+        "devops",
+        "standalone"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "spanner-globally-consistent-store",
+      "description": "8th end-to-end system-composer absorption (Google Spanner / CockroachDB / FoundationDB / YugabyteDB (TrueTime-style bounded-clock + Paxos + 2PC) → native skill, ZERO new basem",
+      "tags": [
+        "spanner",
+        "truetime",
+        "external-consistency",
+        "commit-wait",
+        "paxos",
+        "two-phase-commit",
+        "globally-distributed",
+        "linearizable",
+        "bounded-clock-skew",
+        "cockroachdb"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "spike-feasibility-chain",
+      "description": "Decomposes an unknown into a question table, researches approaches, delivers a validated/invalidated verdict.",
+      "tags": [
+        "spike",
+        "feasibility",
+        "prototype",
+        "throwaway",
+        "validate-before-build",
+        "proof-of-concept",
+        "given-when-then",
+        "experiment",
+        "standalone"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "task-decomposer",
+      "description": "Breaks a feature or goal into ordered independently executable tasks each with acceptance criteria.",
+      "tags": [
+        "decompose",
+        "task-breakdown",
+        "atomic-tasks",
+        "bite-sized",
+        "breakdown",
+        "granularity",
+        "task-list"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "task-validator",
+      "description": "verdict whether each task in a list passes the four atomicity checks (single verb · testable AC · session-sized · no hidden deps)",
+      "tags": [
+        "task-validate",
+        "acceptance-criteria",
+        "atomic-check",
+        "task-review",
+        "plan-review",
+        "scope-check",
+        "system-skill",
+        "quality-gate"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": false
+    },
+    {
+      "name": "tcp-congestion-controller",
+      "description": "5th end-to-end system-composer absorption (TCP Congestion Control (Reno / NewReno / CUBIC / BBR) → native skill, ZERO new internal entries needed)",
+      "tags": [
+        "tcp",
+        "congestion-control",
+        "aimd",
+        "bbr",
+        "cubic",
+        "backpressure",
+        "flow-control",
+        "queue-management",
+        "fair-share"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "tdd",
+      "description": "Produces a complete test-first cycle: behavior list, tracer bullet, RED→GREEN cycles, refactor, final files.",
+      "tags": [
+        "tdd",
+        "red-green-refactor",
+        "test-driven-development",
+        "tracer-bullet",
+        "vertical-slice",
+        "behavior-testing",
+        "standalone"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "terraform-iac-architect",
+      "description": "closes the infrastructure-as-code gap (we shipped code, never PROVISIONED infra)",
+      "tags": [
+        "terraform",
+        "iac",
+        "infrastructure-as-code",
+        "hcl",
+        "provision",
+        "plan-apply",
+        "drift",
+        "modules",
+        "reconcile"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "tla-plus-specifier",
+      "description": "7th end-to-end system-composer absorption (TLA+ / PlusCal (Leslie Lamport) + TLC model checker + Apalache symbolic checker → native skill, ZERO new internal entries needed)",
+      "tags": [
+        "tla-plus",
+        "pluscal",
+        "model-checking",
+        "formal-methods",
+        "refinement",
+        "safety-and-liveness",
+        "counterexample",
+        "invariant",
+        "tlc",
+        "apalache"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "triage-issue",
+      "description": "Traces a bug to root cause, designs a minimal fix, produces an ordered TDD fix plan.",
+      "tags": [
+        "triage-issue",
+        "bug-investigation",
+        "root-cause",
+        "tdd-fix-plan",
+        "github-issue",
+        "codebase-exploration",
+        "single-issue",
+        "output-skill"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "ubiquitous-language",
+      "description": "Builds a bounded-context UBIQUITOUS_LANGUAGE.md with canonical terms, resolved conflicts, and relationships.",
+      "tags": [
+        "ubiquitous-language",
+        "ddd",
+        "glossary",
+        "domain-terms",
+        "terminology",
+        "bounded-context",
+        "UBIQUITOUS_LANGUAGE",
+        "standalone"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "vercel-deploy",
+      "description": "Auto-detects framework, builds, secret-gates, uploads to Vercel, returns live preview URL with manifest.",
+      "tags": [
+        "vercel",
+        "deploy",
+        "deployment",
+        "production",
+        "preview",
+        "nextjs",
+        "vite",
+        "astro",
+        "static-site",
+        "ship",
+        "live",
+        "publish"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "web-extraction-pipeline",
+      "description": "closes the web-extraction gap (bulk crawl → typed records)",
+      "tags": [
+        "scrape",
+        "crawl",
+        "firecrawl",
+        "extract",
+        "structured-output",
+        "web-data",
+        "hexagonal",
+        "pipeline"
+      ],
+      "bundle": "Engineering-Dev",
+      "standalone": true
+    },
+    {
+      "name": "bookkeeping-ledger",
+      "description": "keep books trustworthy by construction — record every transaction as a balanced double-entry transfer, reconcile, and emit statements",
+      "tags": [
+        "finance",
+        "bookkeeping",
+        "double-entry",
+        "journal",
+        "ledger",
+        "trial-balance",
+        "accounting",
+        "audit-trail"
+      ],
+      "bundle": "Finance",
+      "standalone": true
+    },
+    {
+      "name": "defi-yield-tracker",
+      "description": "Aggregates DeFi yields across protocols and surfaces risk-adjusted APY opportunities.",
+      "tags": [
+        "finance",
+        "defi",
+        "yield",
+        "web3",
+        "crypto",
+        "apy",
+        "liquidity-pool",
+        "protocol-risk"
+      ],
+      "bundle": "Finance",
+      "standalone": true
+    },
+    {
+      "name": "onchain-analyst",
+      "description": "Analyses on-chain wallet holdings, transaction history, and protocol safety flags.",
+      "tags": [
+        "finance",
+        "onchain",
+        "web3",
+        "wallet",
+        "blockchain",
+        "crypto",
+        "protocol-safety",
+        "defi"
+      ],
+      "bundle": "Finance",
+      "standalone": true
+    },
+    {
+      "name": "portfolio-allocator",
+      "description": "Constructs a multi-asset portfolio via MPT optimisation with target weights and risk profile.",
+      "tags": [
+        "finance",
+        "portfolio",
+        "allocation",
+        "MPT",
+        "efficient-frontier",
+        "asset-allocation"
+      ],
+      "bundle": "Finance",
+      "standalone": true
+    },
+    {
+      "name": "rebalancer",
+      "description": "Detects portfolio drift and generates minimum tax-aware trade set to restore target weights.",
+      "tags": [
+        "finance",
+        "rebalance",
+        "portfolio",
+        "drift",
+        "threshold-rebalancing",
+        "tax-aware"
+      ],
+      "bundle": "Finance",
+      "standalone": true
+    },
+    {
+      "name": "risk-aggregator",
+      "description": "Rolls up cross-portfolio risk into a VaR figure with stress-test results and gate verdict.",
+      "tags": [
+        "finance",
+        "risk",
+        "portfolio-risk",
+        "var",
+        "cross-portfolio",
+        "risk-aggregator",
+        "drawdown"
+      ],
+      "bundle": "Finance",
+      "standalone": true
+    },
+    {
+      "name": "tax-harvester",
+      "description": "Identifies harvest candidates, enforces wash-sale compliance, and calculates net tax savings.",
+      "tags": [
+        "finance",
+        "tax",
+        "tax-loss-harvesting",
+        "wash-sale",
+        "capital-gains",
+        "crypto-tax"
+      ],
+      "bundle": "Finance",
+      "standalone": true
+    },
+    {
+      "name": "game-balance-tuner",
+      "description": "mechanic/economy → a tuned difficulty curve, economy, and progression pace (the tuning layer below game-design-architect)",
+      "tags": [
+        "game-design",
+        "balance",
+        "difficulty-curve",
+        "economy",
+        "progression",
+        "flow",
+        "tuning",
+        "standalone"
+      ],
+      "bundle": "Game-Design",
+      "standalone": true
+    },
+    {
+      "name": "language-tutor",
+      "description": "Builds a language-learning plan grounded in second-language-acquisition science: a CEFR target, frequency-first",
+      "tags": [
+        "language-learning",
+        "SLA",
+        "spaced-repetition",
+        "CEFR",
+        "comprehensible-input",
+        "vocabulary",
+        "fluency",
+        "immersion"
+      ],
+      "bundle": "Language",
+      "standalone": true
+    },
+    {
+      "name": "spaced-review-scheduler",
+      "description": "item set + recall history → a spaced-repetition review schedule (the RETENTION layer beside language-tutor's teaching)",
+      "tags": [
+        "language",
+        "spaced-repetition",
+        "srs",
+        "review-schedule",
+        "retention",
+        "flashcards",
+        "memory",
+        "standalone"
+      ],
+      "bundle": "Language",
+      "standalone": true
+    },
+    {
+      "name": "contract-review",
+      "description": "review a contract for risk — classify the document + your position, run pre-signing integrity checks, score each clause, and surface redlines",
+      "tags": [
+        "legal",
+        "contracts",
+        "CUAD",
+        "risk",
+        "redlines",
+        "clause-extraction",
+        "NDA"
+      ],
+      "bundle": "Legal",
+      "standalone": true
+    },
+    {
+      "name": "digital-rights-analyzer",
+      "description": "Analyses platform liability, surveillance law, border search rights, and infrastructure obligations.",
+      "tags": [
+        "digital-rights",
+        "section-230",
+        "surveillance",
+        "https",
+        "free-expression",
+        "border-search",
+        "privacy"
+      ],
+      "bundle": "Legal",
+      "standalone": true
+    },
+    {
+      "name": "employment-law-advisor",
+      "description": "first-pass employment-law review: pin the governing jurisdiction first, classify the question, and flag risks + required clauses",
+      "tags": [
+        "legal",
+        "employment",
+        "HR-law",
+        "classification",
+        "non-compete",
+        "wage-hour",
+        "termination",
+        "discrimination"
+      ],
+      "bundle": "Legal",
+      "standalone": true
+    },
+    {
+      "name": "eu-ai-classifier",
+      "description": "Classifies AI systems under EU AI Act risk tiers and outputs mandatory compliance obligations.",
+      "tags": [
+        "eu-ai-act",
+        "ai-regulation",
+        "high-risk-ai",
+        "gpai",
+        "ai-compliance",
+        "fundamental-rights"
+      ],
+      "bundle": "Legal",
+      "standalone": true
+    },
+    {
+      "name": "gdpr-auditor",
+      "description": "Audits GDPR posture, routes data subject requests, and enforces breach notification timelines.",
+      "tags": [
+        "gdpr",
+        "privacy",
+        "data-protection",
+        "data-breach",
+        "lawful-basis",
+        "dpo",
+        "data-subject-rights"
+      ],
+      "bundle": "Legal",
+      "standalone": true
+    },
+    {
+      "name": "ico-rights-manager",
+      "description": "Routes UK information rights requests and enforces ICO and PECR obligations separately from GDPR.",
+      "tags": [
+        "ico",
+        "uk-gdpr",
+        "foi",
+        "freedom-of-information",
+        "dpo",
+        "electronic-marketing",
+        "uk-data"
+      ],
+      "bundle": "Legal",
+      "standalone": true
+    },
+    {
+      "name": "oss-license-validator",
+      "description": "Validates OSS license compatibility, classifies copyleft obligations, and blocks incompatible pairings.",
+      "tags": [
+        "open-source",
+        "license",
+        "gpl",
+        "copyleft",
+        "mit",
+        "apache",
+        "license-compatibility",
+        "ip"
+      ],
+      "bundle": "Legal",
+      "standalone": true
+    },
+    {
+      "name": "recruiting-pipeline",
+      "description": "Runs a role from open to offer as a structured, bias-resistant pipeline: define the scorecard BEFORE seeing",
+      "tags": [
+        "hr",
+        "recruiting",
+        "hiring",
+        "job-description",
+        "resume-screen",
+        "structured-interview",
+        "scorecard",
+        "onboarding"
+      ],
+      "bundle": "People-Ops",
+      "standalone": true
+    },
+    {
+      "name": "competitive-tempo-strategist",
+      "description": "Design initiative-by-relative-tempo against a named adversary — map BOTH decision loops, gate on whether the arena even rewards tempo, audit orientation before speed (fast on a wrong model just errs faster), shorten the slowest stage of YOUR loop, force the adversary to answer st",
+      "tags": [
+        "tempo",
+        "ooda",
+        "initiative",
+        "competitive-strategy",
+        "iteration-speed",
+        "decision-loop",
+        "orientation",
+        "boyd",
+        "cycle-time",
+        "competitor",
+        "system-skill"
+      ],
+      "bundle": "Product-Management",
+      "standalone": false
+    },
+    {
+      "name": "jtbd",
+      "description": "jobs-to-be-done with forces, outcome statements, opportunity scores (ranked)",
+      "tags": [
+        "jtbd",
+        "jobs-to-be-done",
+        "outcome-statements",
+        "user-interviews",
+        "opportunity-score",
+        "product-discovery",
+        "progress-forces",
+        "product-management"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "market-research",
+      "description": "one-page market brief: TAM/SAM/SOM, competitors, ICP, white-space, go/no-go",
+      "tags": [
+        "market-research",
+        "product-management",
+        "tam-sam-som",
+        "competitive-analysis",
+        "icp",
+        "market-sizing",
+        "positioning",
+        "white-space",
+        "standalone"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-discovery",
+      "description": "pain-cluster Discovery Summary + ranked recommendation from raw user signal",
+      "tags": [
+        "pm-discovery",
+        "product-management",
+        "user-research",
+        "problem-space",
+        "discovery",
+        "jtbd",
+        "pain-clusters",
+        "standalone"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-eol-message",
+      "description": "end-of-life announcement: subject, 6-block body, timeline, channel variants",
+      "tags": [
+        "eol-message",
+        "deprecation",
+        "sunset",
+        "end-of-life",
+        "feature-retirement",
+        "migration-guide",
+        "product-management"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-epic-hypothesis",
+      "description": "falsifiable if/then hypothesis + riskiest assumption + kill threshold",
+      "tags": [
+        "epic-hypothesis",
+        "hypothesis-driven",
+        "if-then",
+        "epic-validation",
+        "pm-artifacts",
+        "initiative-framing",
+        "discovery",
+        "falsifiable"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-leadership-suite",
+      "description": "PM leadership artifact (readiness/onboarding/altitude/interview), module-routed",
+      "tags": [
+        "pm-leadership",
+        "pm-career",
+        "director-readiness",
+        "vp-cpo",
+        "executive-onboarding",
+        "altitude-horizon",
+        "ai-readiness",
+        "pm-interview",
+        "30-60-90",
+        "product-sense"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-story-map",
+      "description": "user story map: backbone + cards + release slices + explicit MVP line",
+      "tags": [
+        "story-map",
+        "user-story-mapping",
+        "backbone",
+        "walking-skeleton",
+        "release-slicing",
+        "mvp-planning",
+        "jeff-patton",
+        "release-plan"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-story-split",
+      "description": "INVEST diagnosis + split-pattern → right-sized vertical-slice stories",
+      "tags": [
+        "story-splitting",
+        "epic-breakdown",
+        "user-story-split",
+        "invest",
+        "richard-lawrence",
+        "vertical-slice",
+        "backlog",
+        "sprint-planning",
+        "standalone"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-storyboard",
+      "description": "6-frame concept storyboard for a stakeholder review",
+      "tags": [
+        "storyboard",
+        "6-frame",
+        "narrative",
+        "stakeholder-alignment",
+        "concept-story",
+        "feature-narrative",
+        "user-journey",
+        "pm"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-strategy",
+      "description": "one-page strategy: vision, north-star, bets w/ kill conditions, roadmap",
+      "tags": [
+        "pm-strategy",
+        "product-management",
+        "vision",
+        "north-star",
+        "strategic-bets",
+        "roadmap",
+        "okr"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "pm-workshops-suite",
+      "description": "runnable workshop: timed agenda, facilitation script, artifact template, outputs",
+      "tags": [
+        "pm-workshop",
+        "workshop-facilitation",
+        "positioning-workshop",
+        "problem-framing",
+        "customer-journey-workshop",
+        "lean-ux-workshop",
+        "epic-breakdown",
+        "feature-investment",
+        "context-engineering-pm",
+        "company-research"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "prd",
+      "description": "full PRD (problem, solution, stories, impl+test decisions, out-of-scope)",
+      "tags": [
+        "prd",
+        "product-management",
+        "product-requirements",
+        "spec",
+        "user-stories",
+        "deep-modules",
+        "github-issue",
+        "to-prd"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "saas-metrics",
+      "description": "names the ONE binding constraint + traces cause + ranked intervention plan",
+      "tags": [
+        "saas-metrics",
+        "product-management",
+        "ltv",
+        "cac",
+        "churn",
+        "nrr",
+        "mrr",
+        "retention",
+        "unit-economics",
+        "kpi-dashboard",
+        "standalone"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "user-story",
+      "description": "independently-deliverable stories w/ BDD acceptance criteria + DoD",
+      "tags": [
+        "user-story",
+        "product-management",
+        "invest",
+        "bdd",
+        "acceptance-criteria",
+        "story-breakdown",
+        "vertical-slice"
+      ],
+      "bundle": "Product-Management",
+      "standalone": true
+    },
+    {
+      "name": "deal-qualifier",
+      "description": "the discovery + qualification layer between outreach (reply) and negotiate/close",
+      "tags": [
+        "sales",
+        "qualification",
+        "discovery",
+        "MEDDIC",
+        "BANT",
+        "ICP",
+        "ZOPA",
+        "BATNA",
+        "disqualify",
+        "pipeline",
+        "deal-review",
+        "standalone"
+      ],
+      "bundle": "Sales",
+      "standalone": true
+    },
+    {
+      "name": "algorithm-auditor",
+      "description": "Line-anchored six-dimension audit of trading, ML, crypto, or agent algorithms with deploy verdict.",
+      "tags": [
+        "audit",
+        "algorithm-audit",
+        "bias-detection",
+        "lookahead",
+        "data-leakage",
+        "fairness",
+        "compliance",
+        "pre-deploy",
+        "trading-safety",
+        "ai-safety",
+        "awesome-audit-algorithms"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": true
+    },
+    {
+      "name": "cloud-security-auditor",
+      "description": "Prioritized cloud misconfig findings with remediation diffs, validation commands, and compliance scorecard.",
+      "tags": [
+        "cloud-security",
+        "aws",
+        "gcp",
+        "azure",
+        "prowler",
+        "scoutsuite",
+        "pacu",
+        "trivy",
+        "container-security",
+        "iam-audit",
+        "cloud-misconfig",
+        "s3-exposure"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": true
+    },
+    {
+      "name": "concentric-ring-gauntlet",
+      "description": "design a risk-adaptive cheap→expensive funnel of independent challenge rings; legit users pass passively, confirmed hostiles are captured",
+      "tags": [
+        "security",
+        "defense-in-depth",
+        "gauntlet",
+        "rings",
+        "funnel",
+        "risk-adaptive",
+        "layered",
+        "capture",
+        "defense",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "death-loop-breaker",
+      "description": "decide whether a repeating failure should HALT, COOLDOWN, ESCALATE, or PROCEED, and emit a loop_break_decision envelope its callers can act on",
+      "tags": [
+        "death-loop",
+        "infinite-loop",
+        "retry-loop",
+        "break",
+        "halt",
+        "circuit-breaker",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "debugger-silent-failure",
+      "description": "decide whether a no-error operation silently failed, and hand the visible symptom off to debugger-5whys-trace",
+      "tags": [
+        "debug",
+        "silent-failure",
+        "no-error",
+        "wrong-output",
+        "empty-result",
+        "instrumentation",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "ghost-action-auditor",
+      "description": "Per-action verdict table with pinned-SHA patches and optional agent-claim zero-trust verification.",
+      "tags": [
+        "ghost-action",
+        "github-actions",
+        "supply-chain",
+        "typosquat",
+        "unpinned-sha",
+        "secret-exfil",
+        "workflow-audit",
+        "devsecops",
+        "zero-trust",
+        "verify"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": true
+    },
+    {
+      "name": "honeypot-registry",
+      "description": "— DEFENSIVE (shared signal source)",
+      "tags": [
+        "security",
+        "honeypot",
+        "decoy",
+        "trap-paths",
+        "signal-source",
+        "single-source-of-truth",
+        "defense",
+        "anti-scraper",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "oss-forensics-investigator",
+      "description": "Evidence-registry forensic report on open-source packages with compromise verdict and mitigations.",
+      "tags": [
+        "forensics",
+        "supply-chain",
+        "oss",
+        "security",
+        "github",
+        "compromised",
+        "malicious",
+        "commit",
+        "force-push",
+        "investigation",
+        "npm",
+        "pypi"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": true
+    },
+    {
+      "name": "owasp-security-checklist",
+      "description": "OWASP Top 10 and ASVS audit with per-category verdicts, exploit chains, and deploy verdict.",
+      "tags": [
+        "owasp-audit",
+        "asvs",
+        "vulnerability",
+        "secure-code",
+        "injection",
+        "auth-security",
+        "xss",
+        "sqli",
+        "agentic-ai-security",
+        "mcp-audit",
+        "standalone"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": true
+    },
+    {
+      "name": "secret-scanner",
+      "description": "run secret-detection scanners over a declared target tree and emit a normalized secret_findings envelope that gates secret-remediator",
+      "tags": [
+        "secret-scan",
+        "gitleaks",
+        "trufflehog",
+        "detect-secrets",
+        "api-key",
+        "token",
+        "credential",
+        "hardcoded",
+        "scan-secrets",
+        "git-scan",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "secret-vault",
+      "description": "route every secret operation (register / fetch / inject / rotate / audit / revoke) through the central vault, never letting raw credentials reach skill files, log",
+      "tags": [
+        "security",
+        "secret",
+        "vault",
+        "credential",
+        "api-key",
+        "rotation",
+        "config",
+        "env",
+        "encryption",
+        "zero-trust",
+        "audit-trail",
+        "key-rotation"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "signal-coherence-auditor",
+      "description": "The detector twin of the disguise lesson: a cover/identity/abstraction is betrayed by CONTRADICTION",
+      "tags": [
+        "security",
+        "coherence",
+        "signals",
+        "anomaly",
+        "drift",
+        "bot-detection",
+        "fraud",
+        "integrity",
+        "defense",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "threat-modeler",
+      "description": "Enumerate what can attack a system BEFORE building the defense: assets → trust boundaries → axis-by-axis threats → ranked by cost-of-being-wrong → mitigations mapped to native Sentinel skills",
+      "tags": [
+        "security",
+        "threat-model",
+        "stride",
+        "attack-surface",
+        "trust-boundary",
+        "risk",
+        "defense",
+        "enumeration",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "untrusted-execution-gatekeeper",
+      "description": "Gate any untrusted or semi-trusted execution: verify-before-run + hermetic isolation, pinned+attested supply chain, speculative fast paths that are always verified, deterministic replay for forensics, and per-item gating so one bad input never kills the batch",
+      "tags": [
+        "sandbox",
+        "untrusted-code",
+        "supply-chain",
+        "verifier",
+        "wasm",
+        "ebpf",
+        "provenance",
+        "replay",
+        "isolation",
+        "fail-closed",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "varlock-secrets-shield",
+      "description": "Typed env schema, config loader, CI patch, and phased rollout plan for varlock secret governance.",
+      "tags": [
+        "secrets",
+        "varlock",
+        "env-schema",
+        "typed-env",
+        "secret-governance",
+        "ci-cd",
+        "dotenv",
+        "migration",
+        "standalone"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": true
+    },
+    {
+      "name": "vault-injector",
+      "description": "inject one registered, in-scope, unexpired secret into the calling skill's in-memory process environment, then clear it on completion",
+      "tags": [
+        "security",
+        "vault",
+        "inject",
+        "runtime",
+        "scope-check",
+        "hmac-verify",
+        "env-var",
+        "in-memory",
+        "credential",
+        "system-skill",
+        "idempotent",
+        "bounded"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "vault-registry",
+      "description": "register one declared secret into the vault with a validated scope, an HMAC-protected encrypted store, and an immutable audit trail — OR reject the registration f",
+      "tags": [
+        "security",
+        "vault",
+        "register",
+        "secret",
+        "credential",
+        "api-key",
+        "hmac",
+        "scope",
+        "registration",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "vault-revoker",
+      "description": "mark one named secret as REVOKED — write tombstone, remove ciphertext, update registry, notify scope",
+      "tags": [
+        "security",
+        "vault",
+        "revoke",
+        "emergency",
+        "breach",
+        "CRITICAL",
+        "opus-only",
+        "tombstone",
+        "credential-revocation",
+        "system-skill"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": false
+    },
+    {
+      "name": "web-vuln-scanner",
+      "description": "Fix-ready web vulnerability report with PoC requests, CVSS vectors, and remediation diffs.",
+      "tags": [
+        "web-security",
+        "vuln-scan",
+        "nuclei",
+        "nikto",
+        "sqlmap",
+        "xss",
+        "owasp-zap",
+        "wafw00f",
+        "dalfox",
+        "subdomain-takeover",
+        "web-attack",
+        "pentest"
+      ],
+      "bundle": "Sentinel-Defense",
+      "standalone": true
+    }
+  ]
+}
